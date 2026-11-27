@@ -3,12 +3,35 @@
     <title>weboacu</title>
     <link href="https://observatoriconflicteurba.org/feed.xml" rel="self" />
     <link href="https://observatoriconflicteurba.org" />
-    <updated>2026-11-02T17:18:42+01:00</updated>
+    <updated>2026-11-27T09:29:34+01:00</updated>
     <author>
         <name>OACU</name>
     </author>
     <id>https://observatoriconflicteurba.org</id>
 
+    <entry>
+        <title>Setmana de l&#x27;Antropologia 2026 | Tecnoutopies urbanes: neohigienisme i resistències emergents</title>
+        <author>
+            <name>OACU</name>
+        </author>
+        <link href="https://observatoriconflicteurba.org/setmana-de-lantropologia-2026-or-tecnoutopies-urbanes-neohigienisme-i-resistencies-emergents/"/>
+        <id>https://observatoriconflicteurba.org/setmana-de-lantropologia-2026-or-tecnoutopies-urbanes-neohigienisme-i-resistencies-emergents/</id>
+            <category term="Xerrades"/>
+            <category term="Activitats"/>
+
+        <updated>2026-11-20T09:29:00+01:00</updated>
+            <summary type="html">
+                <![CDATA[
+                    Tecnoutopies urbanes: neohigienisme i resistències emergents és el títol de la taula rodona que tindrà lloc el 24 de novembre a les 16 h al Museu Etnològic i de Cultures del Món de Barcelona. Investigadors de l’Anthropology of Confinement in Urban Contexts (ACU) debatran sobre&hellip;
+                ]]>
+            </summary>
+        <content type="html">
+            <![CDATA[
+                <div><strong>Tecnoutopies urbanes: neohigienisme i resistències emergents</strong> és el títol de la taula rodona que tindrà lloc el 24 de novembre a les 16 h al Museu Etnològic i de Cultures del Món de Barcelona. Investigadors de l’<em>Anthropology of Confinement in Urban Contexts (ACU)</em> debatran sobre les noves formes de control, regulació i transformació de l’espai urbà. La sessió comptarà amb les intervencions de Cecilia Vergnano, Claudio Milano i Manuel Delgado, moderades per Sandra Anitua. L’activitat s’emmarca en l’11a Setmana de l’Antropologia i és d’accés lliure.</div>
+<div><figure class="post__image post__image--center"><img loading="lazy"  src="https://observatoriconflicteurba.org/media/posts/149/Taula-rodona-OACU.png" alt="" width="1414" height="2000" sizes="100vw" srcset="https://observatoriconflicteurba.org/media/posts/149/responsive/Taula-rodona-OACU-xs.png 300w ,https://observatoriconflicteurba.org/media/posts/149/responsive/Taula-rodona-OACU-sm.png 480w ,https://observatoriconflicteurba.org/media/posts/149/responsive/Taula-rodona-OACU-md.png 768w ,https://observatoriconflicteurba.org/media/posts/149/responsive/Taula-rodona-OACU-lg.png 1024w ,https://observatoriconflicteurba.org/media/posts/149/responsive/Taula-rodona-OACU-xl.png 1360w ,https://observatoriconflicteurba.org/media/posts/149/responsive/Taula-rodona-OACU-2xl.png 1600w"></figure></div>
+            ]]>
+        </content>
+    </entry>
     <entry>
         <title>INCIVISMES: diàlegs sobre la destrucció i l’entriment de les ciutats</title>
         <author>
@@ -314,29 +337,6 @@
             <![CDATA[
                 <p><a href="https://observatoriconflicteurba.org/horacio-espinosa/" target="_blank" rel="noopener noreferrer">Horacio Espinosa</a> escriu un fanzine titulat “Trabajando para la Máquina: Fragmentos de vida y muerte de un moderador de contenido” on exposa els efectes psicològics de la moderació de continguts. Espinosa va treballar per Telus, a Barcelona, moderant continguts per Meta. L'obra reflexa aquesta experiència.</p>
 <p>Podeu trobar l'obra a: <a href="https://data-workers.org/horacio/" target="_blank" data-saferedirecturl="https://www.google.com/url?q=https://data-workers.org/horacio/&amp;source=gmail&amp;ust=1776504065920000&amp;usg=AOvVaw2UHHI3FZMhWXgKakBIkP2M" rel="noopener">https://data-workers.org/<wbr>horacio/</a> </p>
-            ]]>
-        </content>
-    </entry>
-    <entry>
-        <title>Seminar Racial Capitalism, Borders and Migrations</title>
-        <author>
-            <name>OACU</name>
-        </author>
-        <link href="https://observatoriconflicteurba.org/seminar-racial-capitalism-borders-and-migrations/"/>
-        <id>https://observatoriconflicteurba.org/seminar-racial-capitalism-borders-and-migrations/</id>
-            <category term="Xerrades"/>
-            <category term="Activitats"/>
-
-        <updated>2026-04-21T15:38:04+02:00</updated>
-            <summary type="html">
-                <![CDATA[
-                    Like racism, contemporary migratory movements are intimately linked to the capitalist system. For this reason, we propose to study any phenomenon related to migration and so-called racial capitalism in an integral and related way. In particular, we are interested in studies, debates and research on&hellip;
-                ]]>
-            </summary>
-        <content type="html">
-            <![CDATA[
-                <p>Like racism, contemporary migratory movements are intimately linked to the capitalist system. For this reason, we propose to study any phenomenon related to migration and so-called racial capitalism in an integral and related way. In particular, we are interested in studies, debates and research on borders, bordering, nationalisms, structural and institutional racism, migratory movements and their settlement, social conflicts linked to it, and, in general, all the ways in which racism is intertwined with capitalism and the role that the State and the Academy occupies in its (re)production.</p>
-<p>Watch the seminar at: https://www.ub.edu/ubtv/colleccio/series/seminar-racial-capitalism-borders-and-migrations</p>
             ]]>
         </content>
     </entry>
