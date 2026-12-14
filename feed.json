@@ -11,6 +11,22 @@
     },
     "items": [
         {
+            "id": "https://observatoriconflicteurba.org/jornades-dones-musulmanes-als-espais-publics-a-la-universitat-de-barcelona/",
+            "url": "https://observatoriconflicteurba.org/jornades-dones-musulmanes-als-espais-publics-a-la-universitat-de-barcelona/",
+            "title": "Jornades «Dones musulmanes als espais públics» a la Universitat de Barcelona",
+            "summary": "Els dies 21 i 22 de desembre de 2026 tindran lloc les jornades «Dones musulmanes als espais públics», a l'Aula Jane Addams de la Facultat de Geografia i Història de la Universitat de Barcelona. Les jornades estan organitzades pel Grup d'Estudis sobre Cultura i Dominació&hellip;",
+            "content_html": "<div>\n<p>Els dies 21 i 22 de desembre de 2026 tindran lloc les jornades «Dones musulmanes als espais públics», a l'Aula Jane Addams de la Facultat de Geografia i Història de la Universitat de Barcelona.</p>\n<p>Les jornades estan organitzades pel Grup d'Estudis sobre Cultura i Dominació (GECD) i l'Observatori d'Antropologia del Conflicte Urbà (OACU), amb el suport de la Universitat de Barcelona, el Departament de Cultura de la Generalitat de Catalunya i l'Institut Català d'Antropologia.</p>\n<figure class=\"post__image post__image--center\"><img loading=\"lazy\"  src=\"https://observatoriconflicteurba.org/media/posts/150/Copia-de-Dones-musulmanes-als-espais-publics.jpg\" alt=\"\" width=\"488\" height=\"610\" sizes=\"100vw\" srcset=\"https://observatoriconflicteurba.org/media/posts/150/responsive/Copia-de-Dones-musulmanes-als-espais-publics-xs.jpg 300w ,https://observatoriconflicteurba.org/media/posts/150/responsive/Copia-de-Dones-musulmanes-als-espais-publics-sm.jpg 480w ,https://observatoriconflicteurba.org/media/posts/150/responsive/Copia-de-Dones-musulmanes-als-espais-publics-md.jpg 768w ,https://observatoriconflicteurba.org/media/posts/150/responsive/Copia-de-Dones-musulmanes-als-espais-publics-lg.jpg 1024w ,https://observatoriconflicteurba.org/media/posts/150/responsive/Copia-de-Dones-musulmanes-als-espais-publics-xl.jpg 1360w ,https://observatoriconflicteurba.org/media/posts/150/responsive/Copia-de-Dones-musulmanes-als-espais-publics-2xl.jpg 1600w\"></figure>\n</div>",
+            "author": {
+                "name": "OACU"
+            },
+            "tags": [
+                   "Jornades",
+                   "Activitats"
+            ],
+            "date_published": "2026-12-14T14:06:12+01:00",
+            "date_modified": "2026-12-14T14:06:23+01:00"
+        },
+        {
             "id": "https://observatoriconflicteurba.org/setmana-de-lantropologia-2026-or-tecnoutopies-urbanes-neohigienisme-i-resistencies-emergents/",
             "url": "https://observatoriconflicteurba.org/setmana-de-lantropologia-2026-or-tecnoutopies-urbanes-neohigienisme-i-resistencies-emergents/",
             "title": "Setmana de l&#x27;Antropologia 2026 | Tecnoutopies urbanes: neohigienisme i resistències emergents",
@@ -142,20 +158,6 @@
             ],
             "date_published": "2026-05-18T09:24:00+02:00",
             "date_modified": "2026-05-19T21:00:28+02:00"
-        },
-        {
-            "id": "https://observatoriconflicteurba.org/trabajando-para-la-maquina-fragmentos-de-vida-y-muerte-de-un-moderador-de-contenido/",
-            "url": "https://observatoriconflicteurba.org/trabajando-para-la-maquina-fragmentos-de-vida-y-muerte-de-un-moderador-de-contenido/",
-            "title": "Trabajando para la Máquina: Fragmentos de vida y muerte de un moderador de contenido",
-            "summary": "Horacio Espinosa escriu un fanzine titulat “Trabajando para la Máquina: Fragmentos de vida y muerte de un moderador de contenido” on exposa els efectes psicològics de la moderació de continguts. Espinosa va treballar per Telus, a Barcelona, moderant continguts per Meta. L'obra reflexa aquesta experiència.",
-            "content_html": "<p><a href=\"https://observatoriconflicteurba.org/horacio-espinosa/\" target=\"_blank\" rel=\"noopener noreferrer\">Horacio Espinosa</a> escriu un fanzine titulat “Trabajando para la Máquina: Fragmentos de vida y muerte de un moderador de contenido” on exposa els efectes psicològics de la moderació de continguts. Espinosa va treballar per Telus, a Barcelona, moderant continguts per Meta. L'obra reflexa aquesta experiència.</p>\n<p>Podeu trobar l'obra a: <a href=\"https://data-workers.org/horacio/\" target=\"_blank\" data-saferedirecturl=\"https://www.google.com/url?q=https://data-workers.org/horacio/&amp;source=gmail&amp;ust=1776504065920000&amp;usg=AOvVaw2UHHI3FZMhWXgKakBIkP2M\" rel=\"noopener\">https://data-workers.org/<wbr>horacio/</a> </p>",
-            "author": {
-                "name": "OACU"
-            },
-            "tags": [
-            ],
-            "date_published": "2026-04-21T15:43:45+02:00",
-            "date_modified": "2026-04-21T15:43:45+02:00"
         }
     ]
 }
